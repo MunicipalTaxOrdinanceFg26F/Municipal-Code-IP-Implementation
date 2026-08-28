@@ -1,0 +1,16 @@
+<CiscoIPPhoneDirectory>
+	<Title>General Directory</Title>
+	<Prompt>Select a contact</Prompt>
+	<DirectoryEntry>
+		<Name>Front Door</Name>
+		<Telephone>16045366152</Telephone>
+	</DirectoryEntry>
+	<DirectoryEntry>
+		<Name>Sunnyside Self Storage</Name>
+		<Telephone>6045315550</Telephone>
+	</DirectoryEntry>
+	<DirectoryEntry>
+		<Name>UPS Store 152nd</Name>
+		<Telephone>7782942512</Telephone>
+	</DirectoryEntry>
+</CiscoIPPhoneDirectory>

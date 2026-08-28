@@ -1,0 +1,24 @@
+<CiscoIPPhoneDirectory>
+	<Title>Health Directory</Title>
+	<Prompt>Select a contact</Prompt>
+	<DirectoryEntry>
+		<Name>49th Parallel Pharmacy</Name>
+		<Telephone>7782947737</Telephone>
+	</DirectoryEntry>
+	<DirectoryEntry>
+		<Name>BC Cancer Agency Dr Do</Name>
+		<Telephone>6049304057</Telephone>
+	</DirectoryEntry>
+	<DirectoryEntry>
+		<Name>Silverline Medical</Name>
+		<Telephone>7788791721</Telephone>
+	</DirectoryEntry>
+	<DirectoryEntry>
+		<Name>South Surrey Rec Center</Name>
+		<Telephone>6045926970</Telephone>
+	</DirectoryEntry>
+	<DirectoryEntry>
+		<Name>Windsor Square Dental Dr May Rane</Name>
+		<Telephone>6045381204</Telephone>
+	</DirectoryEntry>
+</CiscoIPPhoneDirectory>

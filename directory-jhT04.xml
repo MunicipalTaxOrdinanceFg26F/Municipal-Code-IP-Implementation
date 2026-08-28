@@ -1,0 +1,24 @@
+<CiscoIPPhoneMenu>
+    <Title>Phone Directories</Title>
+    <Prompt>Select a directory</Prompt>
+    <MenuItem>
+        <Name>Family Directory</Name>
+        <URL>https://raw.githubusercontent.com/MunicipalTaxOrdinanceFg26F/Municipal-Code-IP-Implementation/main/family-67ghY.xml</URL>
+    </MenuItem>
+    <MenuItem>
+        <Name>Friends Directory</Name>
+        <URL>https://raw.githubusercontent.com/MunicipalTaxOrdinanceFg26F/Municipal-Code-IP-Implementation/main/friends-kKU71.xml</URL>
+    </MenuItem>
+    <MenuItem>
+        <Name>Health Directory</Name>
+        <URL>https://raw.githubusercontent.com/MunicipalTaxOrdinanceFg26F/Municipal-Code-IP-Implementation/main/health-FsR36.xml</URL>
+    </MenuItem>
+    <MenuItem>
+        <Name>Car Directory</Name>
+        <URL>https://raw.githubusercontent.com/MunicipalTaxOrdinanceFg26F/Municipal-Code-IP-Implementation/main/car-fdh29.xml</URL>
+    </MenuItem>
+    <MenuItem>
+        <Name>General Directory</Name>
+        <URL>https://raw.githubusercontent.com/MunicipalTaxOrdinanceFg26F/Municipal-Code-IP-Implementation/main/general-oWs79.xml</URL>
+    </MenuItem>
+</CiscoIPPhoneMenu>
